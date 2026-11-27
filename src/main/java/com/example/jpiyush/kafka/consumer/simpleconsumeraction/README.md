@@ -19,7 +19,7 @@ docker exec -it kafka bash
 ./kafka-topics.sh --bootstrap-server localhost:9092 --list
 ```
 
-2. Start the `SimpleProcessorActionApp` with below config.
+2. Start the `SimpleConsumerActionApp` with below config.
 
 ```java
 SpringApplication.run(

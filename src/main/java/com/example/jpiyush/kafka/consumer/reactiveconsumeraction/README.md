@@ -37,7 +37,7 @@ public Function<Flux<String>, Mono<Void>> consumer() {
 
 ### Demo: Reactive Consumer
 
-1. Start the application. Run `SimpleProcessorActionApp` with the following configuration.
+1. Start the application. Run `ReactiveConsumerActionApp` with the following configuration.
 
 ```java
 SpringApplication.run(

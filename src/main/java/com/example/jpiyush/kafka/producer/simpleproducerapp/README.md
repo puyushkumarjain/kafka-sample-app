@@ -9,7 +9,7 @@ docker compose up
 
 ### Demo 1: Simple Producer
 
-1. Start the `SectionRunner.Consumer` with below config.
+1. Start the `SimpleProducerActionApp.Consumer` with below config.
 
 ```java
 SpringApplication.run(
@@ -17,7 +17,7 @@ SpringApplication.run(
 );
 ```
 
-2. Start the `SectionRunner.Producer` with below config.
+2. Start the `SimpleProducerActionApp.Producer` with below config.
 
 ```java
 SpringApplication.run(
@@ -48,7 +48,7 @@ SpringApplication.run(
 	--partitions 2
 ```
 
-2. Start the `SectionRunner.Consumer` with below config.
+2. Start the `SimpleProducerActionApp.Consumer` with below config.
 
 ```java
 SpringApplication.run(
@@ -56,7 +56,7 @@ SpringApplication.run(
 );
 ```
 
-4. Start the `SectionRunner.Producer` with below config.
+4. Start the `SimpleProducerActionApp.Producer` with below config.
 
 ```java
 SpringApplication.run(
